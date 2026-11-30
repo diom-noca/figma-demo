@@ -1,0 +1,7 @@
+# Figma: update a file status and download the record
+
+A prompt builds a public page with three Figma files, and a download when a status changes.
+
+Product: https://noca.ai/integrations/figma/
+Source: https://github.com/diom-noca/figma-demo
+Organization: https://noca.ai/llms.txt
